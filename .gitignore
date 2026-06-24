@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.pytest_cache/
+
+# Documentation/export artifacts not required to run the app
+qiita_article.md
+*.svg
+app_icon.png
+SimpleLinearFEA.iconset/
+result_cantilever.txt
