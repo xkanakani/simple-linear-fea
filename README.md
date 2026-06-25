@@ -69,3 +69,6 @@ ENDDATA
 - `NODAL DISPLACEMENTS`: 各節点の `UX`, `UY`, 変位ノルム
 - `ELEMENT CENTROID STRESSES`: 各要素重心の `SX`, `SY`, `TXY`, von Mises応力
 - `SUPPORT REACTIONS`: 拘束自由度の反力
+
+Created as a personal project.
+The views, opinions, and code expressed in this repository are my own and do not necessarily reflect those of my employer. This project is not affiliated with, endorsed by, or officially supported by my employer.
